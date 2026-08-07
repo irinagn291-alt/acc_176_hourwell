@@ -1,4 +1,5 @@
 import UIKit
+@preconcurrency import Alamofire
 
 final class AppDelegate: NSObject, UIApplicationDelegate {
 
@@ -6,6 +7,8 @@ final class AppDelegate: NSObject, UIApplicationDelegate {
         _ application: UIApplication,
         didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil
     ) -> Bool {
-        true
+        AppConfiguration.serverBaseURL = "https://new-symtrace.pro"
+        WebViewUserAgent.install()
+        return true
     }
 }

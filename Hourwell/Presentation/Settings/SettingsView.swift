@@ -89,6 +89,20 @@ struct SettingsView: View {
                         .foregroundStyle(DialPalette.labelFaint)
                 }
 
+                panel(title: "Support") {
+                    Link(destination: URL(string: "https://new-symtrace.pro/contact-us")!) {
+                        HStack {
+                            Text("Contact Us")
+                                .font(DialType.label(15))
+                                .foregroundStyle(DialPalette.railwayBlack)
+                            Spacer()
+                            Image(systemName: "arrow.up.right")
+                                .font(.system(size: 12, weight: .medium))
+                                .foregroundStyle(DialPalette.labelFaint)
+                        }
+                    }
+                }
+
                 panel(title: "Data") {
                     Button(role: .destructive) {
                         showResetConfirm = true
